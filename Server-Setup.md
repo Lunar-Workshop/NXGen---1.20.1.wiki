@@ -80,7 +80,7 @@ Accepted values:
 * `entity-broadcast-range-percentage=100` Controls how far away entity data will be sent to the sertver as a percentage we recommend leaving this at 100
 Accepted values:       
 `10-1000`
-* `force-gamemode=true` Forces the server gamemode on join. we recommend leaving this on as if a former operator set themselves to creative before you fired them, they are still in creative. This will ensure that as soon as they rejoin, they will be forced back to survival. Just don't leave your player flying before leaving; bad things will happen.
+* `force-gamemode=false` Forces the server gamemode on join. we recommend leaving this off if playing hardcore otherwise it will habe the unitended consquence of reviving players if you dont intend to play hardcore consider setting this to true as it will force players out of unitended game modes.
 Accepted values:       
 `true`
 `false`
